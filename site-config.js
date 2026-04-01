@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   "mapQuery": "1375 Southdown Rd, Mississauga, ON L5J 2Z1",
   "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=1375+Southdown+Rd,+Mississauga,+ON+L5J+2Z1",
   "mapEmbedUrl": "https://www.google.com/maps?q=1375%20Southdown%20Rd,%20Mississauga,%20ON%20L5J%202Z1&output=embed",
-  "googleReviewsUrl": "https://www.google.com/search?q=Mississauga+Vacuum+Centre+Mississauga+reviews#",
+  "googleReviewsUrl": "https://www.google.com/search?sca_esv=b78cf8500232fcdc&sxsrf=ANbL-n4rq_EmCPdUEOKcDGdPMrL5SSuF2w:1775071608212&si=AL3DRZHrmvnFAVQPOO2Bzhf8AX9KZZ6raUI_dT7DG_z0kV2_xz5PiihN9JHNNWMG6Gh8Mg-nud60Z8QlzCw5EhDya9pFasltkZVqZkFlADnaRi_TnjsjJfJljuzww8qGWNaglshIPRMAmKQe1vIMUrVR0y7ncO65sw%3D%3D&q=Mississauga+Vacuum+Centre+Reviews&sa=X&ved=2ahUKEwia7aGFsc2TAxXbFVkFHehWJ2cQ0bkNegQIPRAF&biw=1738&bih=862&dpr=1.1",
   "hours": {
     "weekdays": "Mon–Fri: 9:00 AM – 6:00 PM",
     "saturday": "Sat: 9:00 AM – 6:00 PM",
